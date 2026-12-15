@@ -1,4 +1,4 @@
-
+![Cloud Engineering Portfolio](./banner.png.jpg)
 # Héctor Andrés Ladino Torres
 
 ### Cloud Engineering | DevOps | Enterprise Software
